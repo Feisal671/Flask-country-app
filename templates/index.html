@@ -31,7 +31,22 @@
       <p><strong>Capital:</strong> {{ country_data.capital }}</p>
       <p><strong>Population:</strong> {{ country_data.population }}</p>
       <p><strong>Region:</strong> {{ country_data.region }}</p>
+
+      <form method = "POST" >
+        <button type="submit" name="add_favourite">Add to Favourites</button>
+      </form>
     </div>
+    {% endif %}
+
+
+
+    {% if favourites %}
+        <div class="card">
+            <h3>Favourites</h3>
+            {% for fav in favourites %}
+                <p>{{ fav }}</p>
+            {% endfor %}
+        </div>
     {% endif %}
   </body>
 </html>
